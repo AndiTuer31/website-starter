@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   BRAND-TOKENS  →  HIER rebranden (nur diese Werte ändern)
+   RGB-Werte (ohne #), Format: R G B
+   ============================================================ */
+:root {
+  --color-primary: 13 45 94;     /* #0D2D5E  Hauptfarbe (Beispiel Navy) */
+  --color-dark: 17 17 17;        /* #111111  dunkle Flächen / Footer */
+  --color-accent: 26 122 110;    /* #1A7A6E  Akzent (Beispiel Teal)  */
+  --color-light: 247 247 245;    /* #F7F7F5  heller Hintergrund      */
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply font-body text-dark bg-white antialiased; }
+h1, h2, h3 { @apply font-heading; }
